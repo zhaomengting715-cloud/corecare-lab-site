@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HPV Vaccine Pop-Up Interest Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">CoreCare Lab</div>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main class="form-page">
+    <section class="form-container">
+      <p class="eyebrow">CoreCare Lab Outreach</p>
+      <h1>HPV Vaccine Pop-Up Interest Form</h1>
+      <p class="form-intro">
+        Please complete the form below. A member of our team will review your information
+        and follow up with you shortly.
+      </p>
+
+      <form id="hpvForm">
+        <div class="form-group">
+          <label>Are you a new patient or an existing patient?</label>
+          <div class="inline-options">
+            <label><input type="radio" name="patient_status" value="New patient" required> New patient</label>
+            <label><input type="radio" name="patient_status" value="Existing patient"> Existing patient</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="0" max="120" required />
+        </div>
+
+        <div class="form-group">
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender" required>
+            <option value="">Select</option>
+            <option>Female</option>
+            <option>Male</option>
+            <option>Non-binary</option>
+            <option>Prefer not to say</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Are you sexually active?</label>
+          <div class="inline-options">
+            <label><input type="radio" name="sexual_activity" value="Yes" required> Yes</label>
+            <label><input type="radio" name="sexual_activity" value="No"> No</label>
+            <label><input type="radio" name="sexual_activity" value="Prefer not to say"> Prefer not to say</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="zipcode">ZIP code</label>
+          <input type="text" id="zipcode" name="zipcode" pattern="[0-9]{5}" placeholder="e.g. 27710" required />
+        </div>
+
+        <div class="form-group">
+          <label for="insurance">Insurance company</label>
+          <input type="text" id="insurance" name="insurance" placeholder="e.g. Blue Cross Blue Shield" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="(555) 555-1234" />
+        </div>
+
+        <div class="form-group">
+          <label>Preferred method of contact</label>
+          <div class="inline-options">
+            <label><input type="radio" name="preferred_contact" value="Email" required> Email</label>
+            <label><input type="radio" name="preferred_contact" value="Phone"> Phone</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="comments">Additional comments (optional)</label>
+          <textarea id="comments" name="comments" rows="4" placeholder="Anything you would like us to know?"></textarea>
+        </div>
+
+        <button type="submit" class="btn full">Submit</button>
+      </form>
+
+      <div id="thankYouMessage" class="thankyou hidden">
+        <h2>Thank you!</h2>
+        <p>Our team will contact you shortly.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
